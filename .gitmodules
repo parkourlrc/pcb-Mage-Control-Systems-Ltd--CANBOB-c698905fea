@@ -1,0 +1,6 @@
+[submodule "arduino-canbus-monitor"]
+	path = arduino-canbus-monitor
+	url = https://github.com/latonita/arduino-canbus-monitor
+[submodule "firmware/arduino-canbus-monitor"]
+	path = firmware/arduino-canbus-monitor
+	url = https://github.com/latonita/arduino-canbus-monitor

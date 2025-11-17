@@ -1,0 +1,2 @@
+# CANBOB PCB Datasheets
+The datasheets in this directory are provided as is and are under the manufacturer's license listed in the datasheet. They are not under the CANBOB projects licenses located in the root of this repository.
