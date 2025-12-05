@@ -251,7 +251,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -264,7 +264,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -273,6 +273,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "087315f4-4152-4b1d-8e52-577115433ae1")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -354,7 +367,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -367,7 +380,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -376,6 +389,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "06035A130GAT2A"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43c0104f-a5ef-464a-a678-6364407e42a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c2c231d-e95f-4944-a441-2503100c5218")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -555,7 +594,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -568,7 +607,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -577,6 +616,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "61201021621"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6333b081-0aeb-4c0f-a146-ac196f3d7d0f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1049,7 +1101,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1062,7 +1114,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1071,6 +1123,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60f364ef-4443-4de5-9ac2-0e66fe845945")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1304,7 +1369,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1317,7 +1382,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1326,6 +1391,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67324003-e448-4ca8-961a-1670dc3aa379")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1559,7 +1637,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1572,7 +1650,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1581,6 +1659,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "06035A130GAT2A"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a19ce9e0-d6ee-4e7f-9c93-ea15bb014f63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95f6d67b-7b5d-490c-9184-120cabc17aca")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1760,7 +1864,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1773,7 +1877,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1782,6 +1886,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "06035A130GAT2A"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a85b8d1d-baea-4951-aa18-e40677430a32")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73fe923d-85bb-4686-80e6-62974921fd0c")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1960,7 +2090,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1973,7 +2103,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Two pin crystal"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1982,6 +2112,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "NX5032GA-12.000M-LN-CD-1"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bb61591-ff9a-4d0a-8716-cc0362578cf9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9bd77875-ec4b-4cfe-8322-e8212a84ce8b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2127,7 +2283,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2140,7 +2296,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2149,6 +2305,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0d9e0f1-d537-4f80-b608-c003ce35342a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2230,7 +2399,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21801e.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2242,7 +2411,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Stand-Alone CAN Controller with SPI Interface, SOIC-18"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2250,6 +2419,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MCP2515T-E/SO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b278705-618e-42cf-b467-57a799cb0268")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2715,7 +2897,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2728,7 +2910,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2737,6 +2919,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d4fd130-1451-4433-b77c-41d50d12b3cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65ac63cd-9837-40f3-ab9f-ab615514d83a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2916,7 +3124,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2929,7 +3137,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2938,6 +3146,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b8471e4-fea7-4bf3-8e6f-0a9c81b2cd73")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3019,7 +3240,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3032,7 +3253,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3041,6 +3262,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac829d60-f10d-46c3-bce6-1b8bce5e6291")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3122,7 +3356,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3135,7 +3369,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3144,6 +3378,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "LS M676_P2R1_1_Z"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef1dfa12-37a3-41c6-b412-935502d81908")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3fec5dd8-3714-4c61-a9cd-8cf0b5c733eb")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3345,7 +3605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3358,7 +3618,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x02, script generated"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3367,6 +3627,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d0571b6-0854-42d3-aa5f-30f6e198c485")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3600,7 +3873,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3613,7 +3886,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3622,6 +3895,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a864af8-b779-48df-83b1-bdf8260ab882")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3801,7 +4087,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3814,7 +4100,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3823,6 +4109,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c918a45-bd8d-4e20-8330-43b0908dca80")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4002,7 +4301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tmux1574.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4014,7 +4313,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Low Capacitance and low resistance 2Ω, 4-Channel, 2:1 Switch, Powered-off Protection with 1.8V logic, 1.5 - 5.5V, TSSOP-16"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4022,6 +4321,45 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Created" "Yiannis Michael. 15/05/2025"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b20aa978-1321-46e8-931d-34c33b392cd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Checked" "Chris Thomas, 16/05/2025"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cfdc3e0-b208-4021-ad37-cb7ba0d22a8a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TMUX1574PW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b06fa04-f138-4c9b-a4db-6435d9cf095d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4427,7 +4765,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4440,7 +4778,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4449,6 +4787,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5577fedf-c148-4ae5-9810-1e62adbd6a8e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4530,7 +4881,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4543,7 +4894,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4552,6 +4903,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce4e66ec-2d82-44e2-a059-439a606d2cf3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c776d60-76ad-42db-8355-df61609775fd")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4731,7 +5108,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4744,7 +5121,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4753,6 +5130,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbe834d4-26e6-4908-8e49-50d9dc76042e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4836,7 +5226,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4849,7 +5239,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mounting Hole without connection"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4937,7 +5327,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4950,7 +5340,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4959,6 +5349,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a16b191d-948d-4e3c-ad98-4a4c49d8a015")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5040,7 +5443,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5052,7 +5455,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Dual-Channel High-Speed ESD Protection, SOT-553"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5060,6 +5463,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TPD2E2U06DRLR"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e083104-e767-4f20-897a-97c1db13ded7")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5352,7 +5768,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5365,7 +5781,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5374,6 +5790,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66dfc08c-bcd2-4304-b7ee-ed0f54caa805")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5553,7 +5982,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5566,7 +5995,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5575,6 +6004,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5dc0910-6126-41ee-bbd8-79cc01c25a7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91b6c79e-bf44-4891-bfed-5a4a9d5fae2c")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5754,7 +6209,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5767,7 +6222,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5776,6 +6231,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97562ef4-883c-44ec-82f7-85dc4b0fd087")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a90ac726-0cef-45f0-a2d5-d83edf73b363")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5955,7 +6436,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5968,7 +6449,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5977,6 +6458,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "LS M676_P2R1_1_Z"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73c87f53-eab4-4394-82d2-a91ee0396748")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84f4f79f-7f2f-4c55-91b0-00ce3fba39d4")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6178,7 +6685,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6191,7 +6698,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6200,6 +6707,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "010cf89b-1525-4c60-b09b-fbfb6c184e9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4810e03d-c6c6-457e-ab3f-e6a56a4e7b78")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6379,7 +6912,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tmux1574.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6391,7 +6924,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Low Capacitance and low resistance 2Ω, 4-Channel, 2:1 Switch, Powered-off Protection with 1.8V logic, 1.5 - 5.5V, TSSOP-16"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6399,6 +6932,45 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Created" "Yiannis Michael. 15/05/2025"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b12e5648-79b0-446f-8c15-66a14cefcdd5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Checked" "Chris Thomas, 16/05/2025"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1417b584-fa1c-4f08-928f-52918455c5d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TMUX1574PW"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d3dda85-9af6-44ed-86c8-2c943bd80d02")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6804,7 +7376,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6817,7 +7389,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Jumper, 2-pole, small symbol, open"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6826,6 +7398,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1f19b94-e2e9-44f4-a3c9-629acee982fe")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7059,7 +7644,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7072,7 +7657,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7081,6 +7666,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "059ad9f4-4d31-4862-bf55-13f95afca027")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7161,7 +7759,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7174,7 +7772,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Two pin crystal"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7183,6 +7781,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fcd2232-0b1c-41e1-8db5-860eef3e921e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "NX5032GA-16.000M-LN-CD-1"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ca8da46-136f-4fe6-a71c-48e849375ddb")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7328,7 +7952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7341,7 +7965,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7350,6 +7974,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b297fc4-deb4-4821-b2ff-b98e28d2aa73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42c131b0-e531-4d53-8434-9bc43e9896e8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7529,7 +8179,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7542,7 +8192,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7551,6 +8201,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "929766bf-ccfb-4878-bc0b-6fa8a69661a2")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7632,7 +8295,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7645,7 +8308,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7654,6 +8317,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72681aab-7071-4d7d-a6d2-68d6bfb6afb9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "10V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bea8edc0-0485-4188-ae92-77683842f8fe")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7833,7 +8522,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7846,7 +8535,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7855,6 +8544,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50328103-9d99-4f06-8c02-23ec11893631")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8034,7 +8736,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8047,7 +8749,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x08, script generated"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8056,6 +8758,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "61200821721"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bef887ef-d204-4097-91f6-3a01eab5978b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8526,7 +9241,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8539,7 +9254,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8548,6 +9263,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14704241-b2bc-4190-bff7-8644f0f18f25")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8629,7 +9357,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8642,7 +9370,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8651,6 +9379,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f4e93e0-6a7d-4c6a-9627-bde258993aeb")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8732,7 +9473,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8745,7 +9486,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8754,6 +9495,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5daaf19-4327-488a-94ab-2f50f6448bca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d05cc76-702f-4633-acd2-e61cc5997b14")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8933,7 +9700,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8946,7 +9713,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8955,6 +9722,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "DX07S016JA1R1500"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d751791-deb0-4b98-8e6b-1b8b0d3c2d4d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9358,7 +10138,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9371,7 +10151,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9380,6 +10160,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ba782de-434a-4487-8df5-cbfb8e3fe8fe")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9463,7 +10256,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9476,7 +10269,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mounting Hole without connection"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9564,7 +10357,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9577,7 +10370,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9586,6 +10379,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5fb1fcd3-eb5a-43a2-bdb5-750756281c5b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9765,7 +10571,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9778,7 +10584,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9787,6 +10593,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0ee5a1d-fc1e-4444-bbb5-a63182e142e5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9868,7 +10687,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9881,7 +10700,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9890,6 +10709,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "205c1f43-f930-49f1-8045-3276f51f041a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10069,7 +10901,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10082,7 +10914,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10091,6 +10923,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebbbbe56-ca1f-4ec2-986f-7c58e60ee73d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10172,7 +11017,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005991B.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10184,7 +11029,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CAN-FD Transceiver,  5Mbps, 5V VCC, 3.3V to 5V VIO, standby mode, SOIC-8"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10192,6 +11037,45 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Created" "Paul Pickering 02/05/2025"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c76aeb9-6ae7-4b63-acfe-7f2bac75363d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Checked" "Chris Thomas 06/05/2025"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c6e8662-cd89-41bc-917b-3bb5dd62d36c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "ATA6561-GAQW-N "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d387cef8-f715-49b9-a80d-1e2799e652b9")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10517,7 +11401,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10530,7 +11414,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10539,6 +11423,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "LS M676_P2R1_1_Z"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f508b8a-52b8-452b-adc2-9834e3d849dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0affb226-ee19-4370-aa2d-c3b7d147724d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10740,7 +11650,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10753,7 +11663,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10762,6 +11672,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "06035A130GAT2A"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96032444-ce55-478c-8d25-553745054109")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d5f27b7-8a76-431e-b7d3-0a052dc2a719")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10941,7 +11877,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10954,7 +11890,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10963,6 +11899,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53dcdb48-d5fd-44f0-a05f-4cbc91e135c4")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11044,7 +11993,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/esdal.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11056,7 +12005,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 2 Channels, SOT23"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11064,6 +12013,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CDSOT23-T05LC-Q "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6395a40c-8bc6-46df-9df1-d841081f6fd2")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11339,7 +12301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11352,7 +12314,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11361,6 +12323,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "384f0f20-85c5-48e7-8df4-1863f6f21784")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11540,7 +12515,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11553,7 +12528,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11562,6 +12537,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9d00fcf-e97a-48cb-bafb-157e5f83dc80")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11643,7 +12631,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11656,7 +12644,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11665,6 +12653,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2beb2817-eb60-4c15-be22-0ec6eabad49c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81da6a8a-9ff0-4b2a-9b3f-42bb222039b9")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11844,7 +12858,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11857,7 +12871,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11866,6 +12880,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2e0eadd-5739-4b9a-8154-89191f70ae01")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12045,7 +13072,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12058,7 +13085,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12067,6 +13094,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5c51ef7-d571-4e33-a868-ce330bb60f36")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12148,7 +13188,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12161,7 +13201,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12170,6 +13210,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "06035A130GAT2A"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d81a06d-6f17-4af8-8898-c7df4babb7b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b10ebfd4-1937-4e74-8ccb-1c5df2bcc77f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12349,7 +13415,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12362,7 +13428,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12371,6 +13437,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "06035A130GAT2A"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbdf9140-4233-45dd-b243-5a5388907497")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f32392d-42d9-4c36-8192-f32de50e17e7")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12550,7 +13642,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/40001906C.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12563,7 +13655,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "20MHz, 32kB Flash, 2kB SRAM, 1kB EEPROM, TQFP-32"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12572,6 +13664,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "ATMEGA328PB_AUR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6f8b726-5cbd-4ab8-a23a-308d8d582d64")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13257,7 +14362,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13270,7 +14375,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13279,6 +14384,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de2363c1-241b-454a-a7ab-d93e65f928aa")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13458,7 +14576,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13471,7 +14589,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13480,6 +14598,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cb66ed6-e928-45b3-bdef-aa5ff7375633")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13659,7 +14790,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13672,7 +14803,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13681,6 +14812,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "741f6fd8-c796-47ea-ab24-61bbfb15c299")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "779b136c-f07b-4d1b-b424-4bbb32fb429e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13860,7 +15017,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13873,7 +15030,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13882,6 +15039,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9afe6eac-62c1-496c-b0eb-ec655b8d2e6d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13963,7 +15133,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13976,7 +15146,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x20, script generated"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13985,6 +15155,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "61202021721"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b74cb823-335e-4fcf-9a2b-9fe40edb58df")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14767,7 +15950,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14780,7 +15963,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14789,6 +15972,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "10V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dac20a35-776b-4cf3-bbfa-f7f4f46fc9ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "090cefb6-be22-4d7f-97bb-747b3fb63f9a")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14968,7 +16177,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14981,7 +16190,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14990,6 +16199,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "538688ea-58fa-4c73-abcb-a3d3c3e21e3d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "236c9c79-050d-43ef-9ded-9f89cd596014")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15169,7 +16404,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15182,7 +16417,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15191,6 +16426,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a59ba637-3f43-4cb4-9d73-8eeb3f03ca17")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15274,7 +16522,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15287,7 +16535,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Mounting Hole without connection"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15375,7 +16623,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15388,7 +16636,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15397,6 +16645,45 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Created" "Darius Nikiperavicius, 24/02/2025"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75737df6-cf5c-4bbe-b3e9-a75408a8102c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Checked" "Chris Thomas, 25/02/2025"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8383752-27df-463b-b9a6-65aa992b5ecd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e419eb5-5b2f-4076-a4c8-04507ca214ec")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15477,7 +16764,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15490,7 +16777,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Two pin crystal"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15499,6 +16786,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c265e3b0-fde1-408f-a24f-bd4b57f7980f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "NX5032GA-16.000M-LN-CD-1"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c6eb671-30e3-48d7-a142-362f88d9b675")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -15644,7 +16957,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.datasheet5.com/pdf-local-2195953"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15656,7 +16969,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "USB serial converter, UART, SOIC-16"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15664,6 +16977,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CH340C"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d922de8-e48e-48ce-937d-07c0e7d42a65")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16069,7 +17395,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16082,7 +17408,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16091,6 +17417,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56057088-3b1d-4803-8006-e2f47796ac31")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16172,7 +17511,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16185,7 +17524,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "USB Micro Type B connector"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16194,6 +17533,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "629105150521"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b063684-931c-4200-9851-ae69e2e3fb57")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16673,7 +18025,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16686,7 +18038,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16695,6 +18047,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MCT06030C5101FPW00"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1fbd13f-f72b-4f96-b7ad-16945710db05")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16874,7 +18239,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16887,7 +18252,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16896,6 +18261,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74c0d11b-5344-4091-bf42-e7bac02fac83")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16979,7 +18357,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16992,7 +18370,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Net tie, 2 pins"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17071,7 +18449,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17084,7 +18462,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17093,6 +18471,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11ec25ba-0bea-4c02-bbef-4027f32472a0")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17174,7 +18565,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17187,7 +18578,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Push button switch, generic, two pins"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17196,6 +18587,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PTS645SM95SMTR92LFS"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b58c3430-6096-4f75-ba8a-cde0362b06a6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17467,7 +18871,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17480,7 +18884,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17489,6 +18893,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "6V3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4025712-78f9-4e4f-8994-7b06ed901d91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0172132a-74e3-4884-a88c-8611d09f6b3b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17668,7 +19098,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17681,7 +19111,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17690,6 +19120,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ca9c2ca-b2a8-432f-9e93-489d22f620e3")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17771,7 +19214,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17784,7 +19227,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17793,6 +19236,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCC1206120RFKEA "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e9e5949-2506-4740-9813-be313cbeb49a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "0.2W"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "433cbfa2-808c-463d-867f-e8f183678e2f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17972,7 +19441,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17985,7 +19454,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17994,6 +19463,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a944e9ed-4c1e-4d88-94d1-11114efbeb96")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18075,7 +19557,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18088,7 +19570,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Fuse"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18097,6 +19579,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "8V, 500 mA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7b39242-3e2d-458a-8dfb-0ed946934a57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PTSLR06038V050"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fdaa280-205a-4157-9187-6951ec12a4a5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18276,7 +19784,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18289,7 +19797,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18298,6 +19806,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1502bec1-9196-4f74-a88b-20d5793dae4f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18379,7 +19900,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18392,7 +19913,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18401,6 +19922,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "29a37be9-a9ba-4f5c-bed9-1e5396f3a810")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18482,7 +20016,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv761.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18495,7 +20029,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "3.3V, 1A, Low Noise, High-PSRR LDO Regulator, 2.5V...16V input, SOT-223"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18504,6 +20038,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TLV76133DCY"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89908c0e-8646-4ebb-878a-f106fe5d2fa7")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18747,7 +20294,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18760,7 +20307,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18769,6 +20316,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e16a720-a203-4dae-a69a-c5bd16d847c9")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18850,7 +20410,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18863,7 +20423,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18872,6 +20432,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MCT06030C5101FPW00"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76ca3d6f-b8a1-4b36-af10-abe381e78392")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19051,7 +20624,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19064,7 +20637,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19073,6 +20646,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "809771b2-9031-4769-908b-a61d44abafd7")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19252,7 +20838,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19265,7 +20851,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19274,6 +20860,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67a23e7a-6991-482f-8ac8-914416fb92a2")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19355,7 +20954,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19368,7 +20967,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Slide Switch, dual pole double throw"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19377,6 +20976,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "JS202011AQN"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15f6ea8f-6b2e-4dba-ba00-301dc0a1d0b3")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19736,7 +21348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19749,7 +21361,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19758,6 +21370,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9740b367-ca0c-43d1-9673-142d35eff09c")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19839,7 +21464,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19852,7 +21477,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19861,6 +21486,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bca08b1-88c9-4e35-9a5c-3b8ceef50867")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19942,7 +21580,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19955,7 +21593,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19964,6 +21602,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "Generic"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02236850-8f22-4c83-b58b-6aed7431dd11")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Rating" "10V"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "237c1910-c3f0-4d28-b54e-8d9d89a3ac35")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -20115,10 +21779,475 @@
 			)
 		)
 	)
+	(footprint "Symbol:OSHW-Logo2_24.3x20mm_SilkScreen"
+		(layer "B.Cu")
+		(uuid "1b24c5a3-055b-44f1-b941-9b0b022a2933")
+		(at 136.03 84.36 180)
+		(descr "Open Source Hardware Symbol")
+		(tags "Logo Symbol OSHW")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "374318fa-5da3-4ba0-b161-d1abbe12490d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "OSHW-Logo2_24.3x20mm_SilkScreen"
+			(at 0.75 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "68918837-f283-4c76-8b2f-65a627d89451")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d1cc58fc-c0ba-434d-9e6f-439193e23557")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c0242cc4-9a2e-4b7d-b35b-921b4dc6072e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(fp_poly
+			(pts
+				(xy 8.892816 -6.566697) (xy 8.950976 -6.592116) (xy 9.089795 -6.702059) (xy 9.208505 -6.86103) (xy 9.281921 -7.030677)
+				(xy 9.29387 -7.114313) (xy 9.253809 -7.231078) (xy 9.165935 -7.292862) (xy 9.071718 -7.330273) (xy 9.028577 -7.337167)
+				(xy 9.007571 -7.287138) (xy 8.96609 -7.178269) (xy 8.947892 -7.129076) (xy 8.845848 -6.958913) (xy 8.698103 -6.874038)
+				(xy 8.508655 -6.876648) (xy 8.494623 -6.879991) (xy 8.393481 -6.927945) (xy 8.319124 -7.021432)
+				(xy 8.268338 -7.171939) (xy 8.237908 -7.390951) (xy 8.224618 -7.689956) (xy 8.223372 -7.849056)
+				(xy 8.222754 -8.099855) (xy 8.218705 -8.270825) (xy 8.207933 -8.379454) (xy 8.187147 -8.44323) (xy 8.153055 -8.479643)
+				(xy 8.102365 -8.506179) (xy 8.099435 -8.507515) (xy 8.001818 -8.548787) (xy 7.953458 -8.563985)
+				(xy 7.946027 -8.518037) (xy 7.939666 -8.391034) (xy 7.934832 -8.199235) (xy 7.931985 -7.958902)
+				(xy 7.931418 -7.783024) (xy 7.934313 -7.442688) (xy 7.945637 -7.184495) (xy 7.969346 -6.993374)
+				(xy 8.009397 -6.854253) (xy 8.069747 -6.75206) (xy 8.154353 -6.671724) (xy 8.237899 -6.615655) (xy 8.438791 -6.541032)
+				(xy 8.672596 -6.524202) (xy 8.892816 -6.566697)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "1dd539b0-b6e2-4443-ba89-9141174648fe")
+		)
+		(fp_poly
+			(pts
+				(xy -4.304284 -6.462865) (xy -4.148128 -6.55319) (xy -4.039559 -6.642845) (xy -3.960155 -6.736776)
+				(xy -3.905454 -6.851646) (xy -3.87099 -7.004114) (xy -3.852299 -7.210844) (xy -3.844919 -7.488496)
+				(xy -3.844061 -7.688086) (xy -3.844061 -8.422766) (xy -4.050862 -8.515472) (xy -4.257662 -8.608179)
+				(xy -4.281992 -7.803492) (xy -4.292045 -7.502966) (xy -4.302591 -7.284835) (xy -4.315657 -7.134186)
+				(xy -4.333271 -7.036107) (xy -4.357461 -6.975688) (xy -4.390254 -6.938016) (xy -4.400775 -6.929862)
+				(xy -4.560187 -6.866178) (xy -4.721321 -6.891378) (xy -4.817241 -6.958238) (xy -4.856259 -7.005616)
+				(xy -4.883267 -7.067787) (xy -4.900432 -7.162039) (xy -4.909918 -7.305657) (xy -4.913893 -7.515931)
+				(xy -4.914559 -7.73507) (xy -4.91469 -8.009999) (xy -4.919397 -8.204602) (xy -4.935154 -8.335851)
+				(xy -4.968433 -8.420718) (xy -5.025707 -8.476177) (xy -5.113447 -8.519201) (xy -5.230638 -8.563907)
+				(xy -5.358632 -8.612571) (xy -5.343396 -7.74891) (xy -5.337261 -7.437565) (xy -5.330082 -7.207483)
+				(xy -5.319795 -7.042614) (xy -5.30433 -6.926909) (xy -5.281621 -6.844316) (xy -5.249601 -6.778788)
+				(xy -5.210997 -6.720974) (xy -5.024747 -6.536283) (xy -4.797479 -6.429481) (xy -4.550291 -6.403898)
+				(xy -4.304284 -6.462865)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "d0b1ce83-e8b7-4308-9ead-39e175081ab7")
+		)
+		(fp_poly
+			(pts
+				(xy 1.776572 -6.536534) (xy 1.997609 -6.618099) (xy 2.176683 -6.762366) (xy 2.24672 -6.86392) (xy 2.323071 -7.050268)
+				(xy 2.321485 -7.18501) (xy 2.241347 -7.275631) (xy 2.211696 -7.29104) (xy 2.083674 -7.339084) (xy 2.018294 -7.326776)
+				(xy 1.996148 -7.246098) (xy 1.99502 -7.201533) (xy 1.954477 -7.037581) (xy 1.848802 -6.922891) (xy 1.701924 -6.867497)
+				(xy 1.537773 -6.881435) (xy 1.404337 -6.953827) (xy 1.359269 -6.99512) (xy 1.327323 -7.045216) (xy 1.305744 -7.120942)
+				(xy 1.291773 -7.239128) (xy 1.282655 -7.4166) (xy 1.275631 -7.670186) (xy 1.273812 -7.750479) (xy 1.267178 -8.025158)
+				(xy 1.259636 -8.218481) (xy 1.248325 -8.346388) (xy 1.230385 -8.424822) (xy 1.202955 -8.469725)
+				(xy 1.163177 -8.497038) (xy 1.13771 -8.509105) (xy 1.029556 -8.550367) (xy 0.96589 -8.563985) (xy 0.944854 -8.518505)
+				(xy 0.932013 -8.381006) (xy 0.9273 -8.149902) (xy 0.930644 -7.823604) (xy 0.931686 -7.773276) (xy 0.939035 -7.475581)
+				(xy 0.947726 -7.258205) (xy 0.960092 -7.104153) (xy 0.97847 -6.99643) (xy 1.005195 -6.918042) (xy 1.042602 -6.851994)
+				(xy 1.06217 -6.823691) (xy 1.174366 -6.698467) (xy 1.29985 -6.601063) (xy 1.315213 -6.592561) (xy 1.540223 -6.525433)
+				(xy 1.776572 -6.536534)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "275ce21c-1cb6-406c-ba18-4c8c4be70dda")
+		)
+		(fp_poly
+			(pts
+				(xy 5.966873 -6.5664) (xy 5.974299 -6.694422) (xy 5.980118 -6.888985) (xy 5.983859 -7.134702) (xy 5.985058 -7.392426)
+				(xy 5.985058 -8.264545) (xy 5.831075 -8.418528) (xy 5.724963 -8.513412) (xy 5.631816 -8.551845)
+				(xy 5.504504 -8.549413) (xy 5.453968 -8.543223) (xy 5.296017 -8.52521) (xy 5.165371 -8.514888) (xy 5.133525 -8.513935)
+				(xy 5.026166 -8.520171) (xy 4.872619 -8.535824) (xy 4.813083 -8.543223) (xy 4.666857 -8.554668)
+				(xy 4.568589 -8.529808) (xy 4.47115 -8.453058) (xy 4.435976 -8.418528) (xy 4.281993 -8.264545) (xy 4.281993 -6.633246)
+				(xy 4.40593 -6.576776) (xy 4.51265 -6.53495) (xy 4.575087 -6.520307) (xy 4.591096 -6.566583) (xy 4.606058 -6.695884)
+				(xy 4.618978 -6.893914) (xy 4.628857 -7.14638) (xy 4.633622 -7.359675) (xy 4.646935 -8.199042) (xy 4.76308 -8.215464)
+				(xy 4.868716 -8.203982) (xy 4.920477 -8.166805) (xy 4.934945 -8.097298) (xy 4.947298 -7.94924) (xy 4.956552 -7.741391)
+				(xy 4.961728 -7.492512) (xy 4.962474 -7.364435) (xy 4.963219 -6.627145) (xy 5.116457 -6.573726)
+				(xy 5.224916 -6.537406) (xy 5.283913 -6.520468) (xy 5.285614 -6.520307) (xy 5.291533 -6.566349)
+				(xy 5.298039 -6.694018) (xy 5.304586 -6.887632) (xy 5.310627 -7.131507) (xy 5.314848 -7.359675)
+				(xy 5.328161 -8.199042) (xy 5.620115 -8.199042) (xy 5.633513 -7.433275) (xy 5.64691 -6.667508) (xy 5.789238 -6.593908)
+				(xy 5.894322 -6.543366) (xy 5.956517 -6.520431) (xy 5.958312 -6.520307) (xy 5.966873 -6.5664)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "4a72cc03-154b-4606-87a6-406e5c158456")
+		)
+		(fp_poly
+			(pts
+				(xy -2.092337 -6.206429) (xy -2.078077 -6.405313) (xy -2.061698 -6.522511) (xy -2.039002 -6.573632)
+				(xy -2.005788 -6.574286) (xy -1.995019 -6.568183) (xy -1.851767 -6.523997) (xy -1.665425 -6.526577)
+				(xy -1.475976 -6.571999) (xy -1.357483 -6.630759) (xy -1.235991 -6.724631) (xy -1.147177 -6.830865)
+				(xy -1.086208 -6.96585) (xy -1.04825 -7.145976) (xy -1.028468 -7.387633) (xy -1.02203 -7.707211)
+				(xy -1.021914 -7.768516) (xy -1.021839 -8.457147) (xy -1.175077 -8.510566) (xy -1.283913 -8.546908)
+				(xy -1.343626 -8.563828) (xy -1.345383 -8.563985) (xy -1.351264 -8.5181) (xy -1.356268 -8.391539)
+				(xy -1.360016 -8.200941) (xy -1.362127 -7.962948) (xy -1.362452 -7.818252) (xy -1.363129 -7.532955)
+				(xy -1.366614 -7.32848) (xy -1.375088 -7.188334) (xy -1.390734 -7.096023) (xy -1.415731 -7.035053)
+				(xy -1.452262 -6.988931) (xy -1.475071 -6.96672) (xy -1.631751 -6.877214) (xy -1.802726 -6.870511)
+				(xy -1.95785 -6.946208) (xy -1.986537 -6.973539) (xy -2.028613 -7.024929) (xy -2.057799 -7.085886)
+				(xy -2.076429 -7.174025) (xy -2.086839 -7.306961) (xy -2.091363 -7.502309) (xy -2.092337 -7.771652)
+				(xy -2.092337 -8.457147) (xy -2.245575 -8.510566) (xy -2.354411 -8.546908) (xy -2.414124 -8.563828)
+				(xy -2.415881 -8.563985) (xy -2.420375 -8.517414) (xy -2.424425 -8.386051) (xy -2.42787 -8.182422)
+				(xy -2.430547 -7.919054) (xy -2.432294 -7.608471) (xy -2.432949 -7.263201) (xy -2.43295 -7.247843)
+				(xy -2.43295 -5.931701) (xy -2.116666 -5.798289) (xy -2.092337 -6.206429)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "1cd453f0-3568-4e07-9e69-4e55962018fb")
+		)
+		(fp_poly
+			(pts
+				(xy -9.919632 -6.443358) (xy -9.691564 -6.56328) (xy -9.523248 -6.756278) (xy -9.463459 -6.880355)
+				(xy -9.416934 -7.066653) (xy -9.393118 -7.302045) (xy -9.39086 -7.558952) (xy -9.409008 -7.809799)
+				(xy -9.446411 -8.027009) (xy -9.501916 -8.183005) (xy -9.518975 -8.209871) (xy -9.72103 -8.410415)
+				(xy -9.961022 -8.530529) (xy -10.221434 -8.56568) (xy -10.484753 -8.511337) (xy -10.558033 -8.478756)
+				(xy -10.700739 -8.378353) (xy -10.825986 -8.245225) (xy -10.837823 -8.228341) (xy -10.885935 -8.146969)
+				(xy -10.917738 -8.059984) (xy -10.936526 -7.945475) (xy -10.945592 -7.78153) (xy -10.948229 -7.54624)
+				(xy -10.948275 -7.493487) (xy -10.948154 -7.476699) (xy -10.461685 -7.476699) (xy -10.458854 -7.698761)
+				(xy -10.447712 -7.846123) (xy -10.424291 -7.941308) (xy -10.384619 -8.006837) (xy -10.364367 -8.028736)
+				(xy -10.24794 -8.111953) (xy -10.134902 -8.108158) (xy -10.020609 -8.035973) (xy -9.952441 -7.958911)
+				(xy -9.91207 -7.846429) (xy -9.889398 -7.669055) (xy -9.887843 -7.648367) (xy -9.883973 -7.326911)
+				(xy -9.924417 -7.088167) (xy -10.008626 -6.9336) (xy -10.136053 -6.864678) (xy -10.18154 -6.86092)
+				(xy -10.300981 -6.879821) (xy -10.382683 -6.945306) (xy -10.432637 -7.070544) (xy -10.456834 -7.268704)
+				(xy -10.461685 -7.476699) (xy -10.948154 -7.476699) (xy -10.946463 -7.242765) (xy -10.938853 -7.067582)
+				(xy -10.922186 -6.946191) (xy -10.893201 -6.856847) (xy -10.84864 -6.777803) (xy -10.838793 -6.763107)
+				(xy -10.67328 -6.565011) (xy -10.49293 -6.450014) (xy -10.273365 -6.404365) (xy -10.198805 -6.402135)
+				(xy -9.919632 -6.443358)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "e251a8e1-a986-4ca9-ab3c-2fd1bd292f04")
+		)
+		(fp_poly
+			(pts
+				(xy 10.572399 -6.594233) (xy 10.764917 -6.720057) (xy 10.857774 -6.832696) (xy 10.93134 -7.037092)
+				(xy 10.937183 -7.19883) (xy 10.923947 -7.415094) (xy 10.425192 -7.633398) (xy 10.182685 -7.74493)
+				(xy 10.024229 -7.83465) (xy 9.941836 -7.912361) (xy 9.927518 -7.987867) (xy 9.973287 -8.070971)
+				(xy 10.023755 -8.126054) (xy 10.170605 -8.214389) (xy 10.330328 -8.220579) (xy 10.47702 -8.151735)
+				(xy 10.584781 -8.014972) (xy 10.604055 -7.96668) (xy 10.696376 -7.815848) (xy 10.802588 -7.751567)
+				(xy 10.948276 -7.696576) (xy 10.948276 -7.905057) (xy 10.935396 -8.046926) (xy 10.884943 -8.166563)
+				(xy 10.779197 -8.303927) (xy 10.76348 -8.321777) (xy 10.645855 -8.443986) (xy 10.544746 -8.50957)
+				(xy 10.41825 -8.539742) (xy 10.313384 -8.549623) (xy 10.125811 -8.552085) (xy 9.992284 -8.520892)
+				(xy 9.908983 -8.474579) (xy 9.778063 -8.372735) (xy 9.687439 -8.262591) (xy 9.630087 -8.124069)
+				(xy 9.59898 -7.93709) (xy 9.587094 -7.681577) (xy 9.586145 -7.551894) (xy 9.589371 -7.396421) (xy 9.883166 -7.396421)
+				(xy 9.886573 -7.479827) (xy 9.895066 -7.493487) (xy 9.95111 -7.474931) (xy 10.071718 -7.425822)
+				(xy 10.232913 -7.356002) (xy 10.266622 -7.340995) (xy 10.470339 -7.237404) (xy 10.582579 -7.146359)
+				(xy 10.607247 -7.061081) (xy 10.548245 -6.974794) (xy 10.499518 -6.936667) (xy 10.323694 -6.860417)
+				(xy 10.159127 -6.873014) (xy 10.021354 -6.966086) (xy 9.925913 -7.131256) (xy 9.895314 -7.262357)
+				(xy 9.883166 -7.396421) (xy 9.589371 -7.396421) (xy 9.592432 -7.248919) (xy 9.615599 -7.024756)
+				(xy 9.66149 -6.861526) (xy 9.735954 -6.741352) (xy 9.844836 -6.646355) (xy 9.892305 -6.615655) (xy 10.107938 -6.535703)
+				(xy 10.344021 -6.530672) (xy 10.572399 -6.594233)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "9b18b0ed-a0a6-43e2-b54a-7ed8b8e9e698")
+		)
+		(fp_poly
+			(pts
+				(xy 3.989857 -6.924093) (xy 3.989239 -7.287769) (xy 3.986847 -7.567532) (xy 3.981671 -7.776784)
+				(xy 3.972704 -7.928926) (xy 3.958936 -8.037359) (xy 3.939361 -8.115485) (xy 3.912968 -8.176707)
+				(xy 3.892984 -8.211652) (xy 3.727483 -8.401157) (xy 3.517648 -8.519942) (xy 3.285486 -8.562564)
+				(xy 3.053008 -8.523583) (xy 2.914572 -8.453532) (xy 2.769242 -8.332353) (xy 2.670195 -8.184354)
+				(xy 2.610435 -7.990534) (xy 2.582969 -7.731892) (xy 2.579079 -7.542146) (xy 2.579603 -7.52851) (xy 2.919541 -7.52851)
+				(xy 2.921617 -7.746096) (xy 2.93113 -7.890134) (xy 2.953008 -7.984364) (xy 2.992176 -8.052523) (xy 3.038976 -8.103936)
+				(xy 3.196146 -8.203175) (xy 3.3649 -8.211653) (xy 3.524393 -8.128799) (xy 3.536807 -8.117572) (xy 3.589791 -8.059171)
+				(xy 3.623014 -7.989686) (xy 3.641 -7.88627) (xy 3.648275 -7.726073) (xy 3.649426 -7.548965) (xy 3.646932 -7.326467)
+				(xy 3.636608 -7.178037) (xy 3.614191 -7.080489) (xy 3.575418 -7.010637) (xy 3.543626 -6.973539)
+				(xy 3.395939 -6.879975) (xy 3.225846 -6.868725) (xy 3.063492 -6.94019) (xy 3.03216 -6.96672) (xy 2.978822 -7.025636)
+				(xy 2.945531 -7.095837) (xy 2.927656 -7.200418) (xy 2.920566 -7.362479) (xy 2.919541 -7.52851) (xy 2.579603 -7.52851)
+				(xy 2.59084 -7.236579) (xy 2.630787 -7.006993) (xy 2.705913 -6.834387) (xy 2.823214 -6.69976) (xy 2.914572 -6.630759)
+				(xy 3.080627 -6.556214) (xy 3.273092 -6.521613) (xy 3.451999 -6.530875) (xy 3.552108 -6.568238)
+				(xy 3.591393 -6.578872) (xy 3.617461 -6.539225) (xy 3.635658 -6.432981) (xy 3.649426 -6.271145)
+				(xy 3.664499 -6.090902) (xy 3.685436 -5.982458) (xy 3.723532 -5.920446) (xy 3.790085 -5.879499)
+				(xy 3.831897 -5.861366) (xy 3.990039 -5.79512) (xy 3.989857 -6.924093)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "570082f9-0516-4a18-bbbb-df3ac4a06279")
+		)
+		(fp_poly
+			(pts
+				(xy -6.140747 -6.474461) (xy -5.948903 -6.603519) (xy -5.800648 -6.789915) (xy -5.712084 -7.027109)
+				(xy -5.694172 -7.201691) (xy -5.696206 -7.274544) (xy -5.71324 -7.330324) (xy -5.760064 -7.380298)
+				(xy -5.851473 -7.435733) (xy -6.002258 -7.507896) (xy -6.227213 -7.608055) (xy -6.228352 -7.608558)
+				(xy -6.435415 -7.703396) (xy -6.605212 -7.787609) (xy -6.720388 -7.852133) (xy -6.76359 -7.8879)
+				(xy -6.763601 -7.888188) (xy -6.725525 -7.966074) (xy -6.636484 -8.051924) (xy -6.534263 -8.113769)
+				(xy -6.482474 -8.126054) (xy -6.341184 -8.083564) (xy -6.219512 -7.977152) (xy -6.160145 -7.860156)
+				(xy -6.103033 -7.773905) (xy -5.991161 -7.675681) (xy -5.859654 -7.590827) (xy -5.743632 -7.544681)
+				(xy -5.719371 -7.542146) (xy -5.692062 -7.583868) (xy -5.690416 -7.690519) (xy -5.710486 -7.834321)
+				(xy -5.748322 -7.987501) (xy -5.799977 -8.122283) (xy -5.802586 -8.127516) (xy -5.958031 -8.344557)
+				(xy -6.159493 -8.492185) (xy -6.388288 -8.564644) (xy -6.625733 -8.556177) (xy -6.853146 -8.461027)
+				(xy -6.863257 -8.454337) (xy -7.04215 -8.292211) (xy -7.15978 -8.080682) (xy -7.224877 -7.802543)
+				(xy -7.233613 -7.724398) (xy -7.249086 -7.355549) (xy -7.230537 -7.183541) (xy -6.763601 -7.183541)
+				(xy -6.757534 -7.290838) (xy -6.724351 -7.322152) (xy -6.641623 -7.298725) (xy -6.511221 -7.243348)
+				(xy -6.365457 -7.173932) (xy -6.361834 -7.172094) (xy -6.238283 -7.107108) (xy -6.188697 -7.06374)
+				(xy -6.200925 -7.018275) (xy -6.252412 -6.958536) (xy -6.383399 -6.872085) (xy -6.524462 -6.865733)
+				(xy -6.650995 -6.928649) (xy -6.738392 -7.050003) (xy -6.763601 -7.183541) (xy -7.230537 -7.183541)
+				(xy -7.21726 -7.060435) (xy -7.135609 -6.826382) (xy -7.021939 -6.662413) (xy -6.816775 -6.496716)
+				(xy -6.590786 -6.414519) (xy -6.360075 -6.409281) (xy -6.140747 -6.474461)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "79906fdf-f161-4b65-9cab-68b5d056f084")
+		)
+		(fp_poly
+			(pts
+				(xy 0.133241 -6.540601) (xy 0.323905 -6.611403) (xy 0.326086 -6.612764) (xy 0.444006 -6.69955) (xy 0.53106 -6.800973)
+				(xy 0.592286 -6.933145) (xy 0.632723 -7.112182) (xy 0.657409 -7.354195) (xy 0.671382 -7.675299)
+				(xy 0.672607 -7.721048) (xy 0.6902 -8.410869) (xy 0.542152 -8.487427) (xy 0.43503 -8.539163) (xy 0.370351 -8.563678)
+				(xy 0.367359 -8.563985) (xy 0.356166 -8.518751) (xy 0.347275 -8.396736) (xy 0.341806 -8.218468)
+				(xy 0.340613 -8.074116) (xy 0.340586 -7.840271) (xy 0.329896 -7.693419) (xy 0.292633 -7.623376)
+				(xy 0.212888 -7.619958) (xy 0.074749 -7.672983) (xy -0.133812 -7.770454) (xy -0.287171 -7.851409)
+				(xy -0.366048 -7.921644) (xy -0.389236 -7.998194) (xy -0.389272 -8.001982) (xy -0.351007 -8.133852)
+				(xy -0.237717 -8.205091) (xy -0.064336 -8.21541) (xy 0.06055 -8.21362) (xy 0.126399 -8.249589) (xy 0.167464 -8.335985)
+				(xy 0.191099 -8.446054) (xy 0.157039 -8.508508) (xy 0.144214 -8.517446) (xy 0.023472 -8.553343)
+				(xy -0.145612 -8.558426) (xy -0.319739 -8.534631) (xy -0.443124 -8.491147) (xy -0.613713 -8.346309)
+				(xy -0.710681 -8.144694) (xy -0.729885 -7.98718) (xy -0.71523 -7.845104) (xy -0.662199 -7.729127)
+				(xy -0.557194 -7.626121) (xy -0.386614 -7.522954) (xy -0.136862 -7.406496) (xy -0.121647 -7.399914)
+				(xy 0.103329 -7.295981) (xy 0.242157 -7.210743) (xy 0.301662 -7.134147) (xy 0.288672 -7.056139)
+				(xy 0.210012 -6.966664) (xy 0.18649 -6.946073) (xy 0.028933 -6.866236) (xy -0.134323 -6.869597)
+				(xy -0.276505 -6.947874) (xy -0.37084 -7.092781) (xy -0.379605 -7.121224) (xy -0.464962 -7.259174)
+				(xy -0.573271 -7.32562) (xy -0.729885 -7.391471) (xy -0.729885 -7.221097) (xy -0.682244 -6.973454)
+				(xy -0.540841 -6.746307) (xy -0.467258 -6.670318) (xy -0.299991 -6.57279) (xy -0.087274 -6.52864)
+				(xy 0.133241 -6.540601)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "4d000e16-956f-4090-aed1-6707e3c93e77")
+		)
+		(fp_poly
+			(pts
+				(xy 7.190678 -6.558594) (xy 7.330782 -6.622323) (xy 7.44075 -6.699543) (xy 7.521324 -6.785887) (xy 7.576954 -6.897272)
+				(xy 7.612089 -7.049616) (xy 7.631179 -7.258835) (xy 7.638672 -7.540846) (xy 7.639464 -7.726555)
+				(xy 7.639464 -8.451046) (xy 7.515527 -8.507515) (xy 7.41791 -8.548787) (xy 7.36955 -8.563985) (xy 7.360298 -8.518762)
+				(xy 7.352958 -8.396824) (xy 7.348464 -8.218772) (xy 7.34751 -8.077395) (xy 7.34341 -7.873146) (xy 7.332354 -7.711113)
+				(xy 7.316211 -7.611891) (xy 7.303387 -7.590805) (xy 7.217186 -7.612338) (xy 7.081862 -7.667566)
+				(xy 6.92517 -7.742436) (xy 6.774863 -7.822892) (xy 6.658693 -7.89488) (xy 6.604413 -7.944346) (xy 6.604198 -7.944881)
+				(xy 6.608867 -8.036428) (xy 6.650732 -8.12382) (xy 6.724235 -8.194802) (xy 6.831516 -8.218543) (xy 6.923202 -8.215777)
+				(xy 7.053058 -8.213741) (xy 7.121221 -8.244164) (xy 7.162159 -8.324543) (xy 7.167321 -8.3397) (xy 7.185067 -8.454331)
+				(xy 7.137609 -8.523934) (xy 7.013907 -8.557105) (xy 6.880281 -8.56324) (xy 6.639817 -8.517763) (xy 6.515338 -8.452817)
+				(xy 6.361605 -8.300246) (xy 6.280073 -8.112971) (xy 6.272756 -7.915085) (xy 6.341669 -7.730685)
+				(xy 6.445328 -7.615134) (xy 6.548823 -7.550442) (xy 6.711492 -7.468542) (xy 6.901054 -7.385486)
+				(xy 6.93265 -7.372795) (xy 7.140869 -7.280908) (xy 7.260898 -7.199923) (xy 7.299501 -7.119413) (xy 7.26344 -7.02895)
+				(xy 7.201533 -6.958238) (xy 7.055213 -6.87117) (xy 6.894217 -6.86464) (xy 6.746573 -6.931735) (xy 6.64031 -7.065544)
+				(xy 6.626362 -7.100067) (xy 6.54516 -7.227042) (xy 6.426608 -7.321309) (xy 6.277012 -7.398668) (xy 6.277012 -7.179307)
+				(xy 6.285817 -7.04528) (xy 6.32357 -6.939644) (xy 6.407279 -6.826939) (xy 6.487636 -6.740127) (xy 6.612591 -6.617204)
+				(xy 6.709677 -6.551171) (xy 6.813954 -6.524684) (xy 6.931989 -6.520307) (xy 7.190678 -6.558594)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "fbb560a6-8a4a-47e3-be11-b391f7c49cbe")
+		)
+		(fp_poly
+			(pts
+				(xy -8.046834 -6.436506) (xy -7.860916 -6.529204) (xy -7.69682 -6.699885) (xy -7.651628 -6.763107)
+				(xy -7.602396 -6.845834) (xy -7.570453 -6.935687) (xy -7.552178 -7.055608) (xy -7.543952 -7.228537)
+				(xy -7.542145 -7.456835) (xy -7.550303 -7.769693) (xy -7.578659 -8.004598) (xy -7.633038 -8.179847)
+				(xy -7.719263 -8.313738) (xy -7.843159 -8.424569) (xy -7.852263 -8.431131) (xy -7.974366 -8.498256)
+				(xy -8.1214 -8.531467) (xy -8.308396 -8.539655) (xy -8.612387 -8.539655) (xy -8.612515 -8.834762)
+				(xy -8.615344 -8.999117) (xy -8.632582 -9.095523) (xy -8.67763 -9.153343) (xy -8.763886 -9.201941)
+				(xy -8.784601 -9.211869) (xy -8.881538 -9.258398) (xy -8.956593 -9.287786) (xy -9.012402 -9.290324)
+				(xy -9.051603 -9.256302) (xy -9.076832 -9.176012) (xy -9.090728 -9.039743) (xy -9.095927 -8.837787)
+				(xy -9.095066 -8.560434) (xy -9.090784 -8.197976) (xy -9.089447 -8.08956) (xy -9.084629 -7.715837)
+				(xy -9.080313 -7.471369) (xy -8.612643 -7.471369) (xy -8.610015 -7.678877) (xy -8.598333 -7.814645)
+				(xy -8.571903 -7.904192) (xy -8.525031 -7.973039) (xy -8.493207 -8.006618) (xy -8.363108 -8.104869)
+				(xy -8.247921 -8.112866) (xy -8.129066 -8.03173) (xy -8.126053 -8.028736) (xy -8.077695 -7.96603)
+				(xy -8.048278 -7.880808) (xy -8.03344 -7.749564) (xy -8.028819 -7.548793) (xy -8.028735 -7.504314)
+				(xy -8.039902 -7.227639) (xy -8.076253 -7.035842) (xy -8.142059 -6.918757) (xy -8.241593 -6.866215)
+				(xy -8.299119 -6.86092) (xy -8.435649 -6.885767) (xy -8.529298 -6.967581) (xy -8.58567 -7.11727)
+				(xy -8.610367 -7.345743) (xy -8.612643 -7.471369) (xy -9.080313 -7.471369) (xy -9.079522 -7.426587)
+				(xy -9.072922 -7.20897) (xy -9.063623 -7.050146) (xy -9.050423 -6.937274) (xy -9.032115 -6.857513)
+				(xy -9.007497 -6.798023) (xy -8.975363 -6.745963) (xy -8.961585 -6.726373) (xy -8.778812 -6.541328)
+				(xy -8.547724 -6.436412) (xy -8.28041 -6.407163) (xy -8.046834 -6.436506)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "0b3009ce-b808-448f-ba78-4afea57c9cbb")
+		)
+		(fp_poly
+			(pts
+				(xy 0.348357 9.245003) (xy 0.611677 9.243561) (xy 0.802246 9.239658) (xy 0.932345 9.232063) (xy 1.014257 9.21955)
+				(xy 1.060266 9.200889) (xy 1.082653 9.174852) (xy 1.093702 9.140212) (xy 1.094776 9.135728) (xy 1.111559 9.054811)
+				(xy 1.142625 8.895158) (xy 1.184742 8.673762) (xy 1.234679 8.407615) (xy 1.289203 8.11371) (xy 1.291107 8.103388)
+				(xy 1.345723 7.815364) (xy 1.396822 7.560885) (xy 1.441106 7.355215) (xy 1.475279 7.213615) (xy 1.496043 7.15135)
+				(xy 1.497033 7.150247) (xy 1.558199 7.119841) (xy 1.68431 7.069172) (xy 1.848131 7.009178) (xy 1.849043 7.008858)
+				(xy 2.055388 6.931296) (xy 2.29866 6.832493) (xy 2.527969 6.733152) (xy 2.538822 6.72824) (xy 2.912317 6.558724)
+				(xy 3.739365 7.123505) (xy 3.993077 7.29568) (xy 4.222902 7.449605) (xy 4.415525 7.576526) (xy 4.557632 7.667691)
+				(xy 4.635907 7.714345) (xy 4.64334 7.717805) (xy 4.700224 7.7024) (xy 4.806469 7.628073) (xy 4.966219 7.491319)
+				(xy 5.183616 7.288632) (xy 5.405548 7.072992) (xy 5.619491 6.860497) (xy 5.810969 6.66659) (xy 5.968455 6.503246)
+				(xy 6.080422 6.382439) (xy 6.135343 6.316145) (xy 6.137386 6.312732) (xy 6.143458 6.267239) (xy 6.120584 6.192944)
+				(xy 6.063115 6.079814) (xy 5.965399 5.917815) (xy 5.821784 5.696914) (xy 5.630333 5.41254) (xy 5.460423 5.162241)
+				(xy 5.308538 4.93775) (xy 5.183455 4.7521) (xy 5.093949 4.618325) (xy 5.0488 4.549458) (xy 5.045958 4.544782)
+				(xy 5.05147 4.478799) (xy 5.093255 4.350552) (xy 5.162997 4.18428) (xy 5.187854 4.131181) (xy 5.296311 3.894623)
+				(xy 5.41202 3.626211) (xy 5.506015 3.393965) (xy 5.573745 3.221593) (xy 5.627543 3.090597) (xy 5.658631 3.022133)
+				(xy 5.662496 3.016858) (xy 5.719671 3.00812) (xy 5.854448 2.984177) (xy 6.048906 2.948438) (xy 6.285125 2.904311)
+				(xy 6.545184 2.855205) (xy 6.811163 2.804528) (xy 7.065143 2.755687) (xy 7.289201 2.712091) (xy 7.46542 2.677149)
+				(xy 7.575877 2.654268) (xy 7.60297 2.647799) (xy 7.630956 2.631833) (xy 7.652081 2.595773) (xy 7.667297 2.527448)
+				(xy 7.677553 2.414685) (xy 7.6838 2.245314) (xy 7.686988 2.007162) (xy 7.688067 1.688058) (xy 7.688123 1.557259)
+				(xy 7.688123 0.493489) (xy 7.432663 0.443067) (xy 7.290537 0.415727) (xy 7.07845 0.375818) (xy 6.822193 0.328155)
+				(xy 6.547558 0.277554) (xy 6.471648 0.263656) (xy 6.218221 0.214383) (xy 5.997447 0.16593) (xy 5.827857 0.122785)
+				(xy 5.72798 0.089437) (xy 5.711343 0.079498) (xy 5.670489 0.009109) (xy 5.611913 -0.127283) (xy 5.546955 -0.302805)
+				(xy 5.534071 -0.340613) (xy 5.448934 -0.57503) (xy 5.343256 -0.839524) (xy 5.23984 -1.077041) (xy 5.23933 -1.078144)
+				(xy 5.067112 -1.450733) (xy 5.633524 -2.283893) (xy 6.199935 -3.117053) (xy 5.472702 -3.8455) (xy 5.252748 -4.062302)
+				(xy 5.052132 -4.253414) (xy 4.882122 -4.408636) (xy 4.753985 -4.517764) (xy 4.678989 -4.570595)
+				(xy 4.668231 -4.573947) (xy 4.605067 -4.547549) (xy 4.47618 -4.47416) (xy 4.295649 -4.362484) (xy 4.077554 -4.221224)
+				(xy 3.841754 -4.063027) (xy 3.602436 -3.901664) (xy 3.389059 -3.761252) (xy 3.215175 -3.650431)
+				(xy 3.094334 -3.577838) (xy 3.040263 -3.552108) (xy 2.974294 -3.57388) (xy 2.849198 -3.631251) (xy 2.69078 -3.7123)
+				(xy 2.673987 -3.721309) (xy 2.460652 -3.8283) (xy 2.314364 -3.880772) (xy 2.22338 -3.88133) (xy 2.175959 -3.83258)
+				(xy 2.175683 -3.831897) (xy 2.15198 -3.774164) (xy 2.095449 -3.637115) (xy 2.010474 -3.431357) (xy 1.901438 -3.167498)
+				(xy 1.772724 -2.856144) (xy 1.628715 -2.507904) (xy 1.489251 -2.170744) (xy 1.33598 -1.798666) (xy 1.195251 -1.453987)
+				(xy 1.071282 -1.147271) (xy 0.968291 -0.889085) (xy 0.890496 -0.689994) (xy 0.842114 -0.560565)
+				(xy 0.827204 -0.512261) (xy 0.864594 -0.45685) (xy 0.962398 -0.368538) (xy 1.092815 -0.271174) (xy 1.464223 0.036747)
+				(xy 1.75453 0.389696) (xy 1.960256 0.780239) (xy 2.077923 1.200943) (xy 2.104051 1.644371) (xy 2.08506 1.849042)
+				(xy 1.981583 2.273677) (xy 1.803373 2.648664) (xy 1.561482 2.970304) (xy 1.266963 3.234899) (xy 0.930871 3.43875)
+				(xy 0.564258 3.578158) (xy 0.178177 3.649426) (xy -0.216319 3.648855) (xy -0.608175 3.572746) (xy -0.98634 3.417401)
+				(xy -1.33976 3.179121) (xy -1.487273 3.044361) (xy -1.770184 2.698321) (xy -1.967168 2.320174) (xy -2.079536 1.920945)
+				(xy -2.108599 1.511655) (xy -2.055669 1.103328) (xy -1.922057 0.706987) (xy -1.709075 0.333655)
+				(xy -1.418034 -0.005645) (xy -1.092814 -0.271174) (xy -0.957348 -0.372671) (xy -0.861651 -0.460025)
+				(xy -0.827203 -0.512343) (xy -0.84524 -0.569398) (xy -0.896538 -0.705698) (xy -0.976876 -0.910678)
+				(xy -1.082036 -1.173772) (xy -1.207796 -1.484416) (xy -1.349937 -1.832043) (xy -1.489635 -2.170826)
+				(xy -1.643759 -2.543222) (xy -1.786518 -2.888307) (xy -1.913529 -3.195477) (xy -2.020411 -3.454125)
+				(xy -2.10278 -3.653647) (xy -2.156253 -3.783435) (xy -2.176067 -3.831897) (xy -2.222876 -3.881129)
+				(xy -2.313417 -3.880985) (xy -2.459342 -3.828877) (xy -2.672302 -3.722216) (xy -2.673986 -3.721309)
+				(xy -2.83433 -3.638536) (xy -2.963948 -3.578242) (xy -3.037037 -3.552346) (xy -3.040263 -3.552108)
+				(xy -3.095284 -3.578374) (xy -3.216757 -3.651416) (xy -3.391129 -3.762595) (xy -3.60485 -3.903273)
+				(xy -3.841753 -4.063027) (xy -4.082945 -4.224779) (xy -4.300326 -4.36545) (xy -4.479816 -4.476335)
+				(xy -4.607336 -4.54873) (xy -4.66823 -4.573947) (xy -4.724303 -4.540803) (xy -4.83704 -4.448173)
+				(xy -4.995177 -4.306257) (xy -5.187449 -4.125255) (xy -5.402591 -3.915369) (xy -5.472952 -3.845249)
+				(xy -6.200434 -3.116552) (xy -5.646705 -2.3039) (xy -5.478423 -2.054342) (xy -5.330729 -1.830366)
+				(xy -5.21191 -1.644949) (xy -5.13025 -1.511065) (xy -5.094036 -1.44169) (xy -5.092975 -1.436755)
+				(xy -5.112067 -1.371364) (xy -5.163418 -1.239825) (xy -5.23814 -1.064181) (xy -5.290588 -0.946591)
+				(xy -5.388654 -0.721461) (xy -5.481007 -0.494015) (xy -5.552606 -0.301839) (xy -5.572056 -0.243295)
+				(xy -5.627314 -0.086956) (xy -5.681331 0.033842) (xy -5.711001 0.079498) (xy -5.776476 0.107439)
+				(xy -5.919376 0.147049) (xy -6.121161 0.193838) (xy -6.363288 0.243317) (xy -6.471647 0.263656)
+				(xy -6.746811 0.314219) (xy -7.010746 0.363178) (xy -7.237659 0.405719) (xy -7.401761 0.437025)
+				(xy -7.432662 0.443067) (xy -7.688122 0.493489) (xy -7.688122 1.557259) (xy -7.687548 1.90705) (xy -7.685193 2.1717)
+				(xy -7.680107 2.363378) (xy -7.671339 2.494256) (xy -7.657938 2.576507) (xy -7.638954 2.622302)
+				(xy -7.613438 2.643812) (xy -7.602969 2.647799) (xy -7.539826 2.661944) (xy -7.400325 2.690166)
+				(xy -7.202389 2.729057) (xy -6.963935 2.775208) (xy -6.702886 2.825212) (xy -6.437161 2.875659)
+				(xy -6.184681 2.923142) (xy -5.963365 2.964252) (xy -5.791134 2.995581) (xy -5.685908 3.013722)
+				(xy -5.662495 3.016858) (xy -5.641284 3.058827) (xy -5.594332 3.17063) (xy -5.530419 3.331112) (xy -5.506014 3.393965)
+				(xy -5.40758 3.636797) (xy -5.291666 3.905082) (xy -5.187853 4.131181) (xy -5.111465 4.304065) (xy -5.060644 4.446123)
+				(xy -5.043679 4.533122) (xy -5.046384 4.544782) (xy -5.082239 4.59983) (xy -5.164108 4.722261) (xy -5.283205 4.899038)
+				(xy -5.430742 5.117123) (xy -5.597931 5.36348) (xy -5.63099 5.412109) (xy -5.82498 5.700227) (xy -5.967579 5.919623)
+				(xy -6.064473 6.080398) (xy -6.121346 6.192654) (xy -6.143884 6.26649) (xy -6.137772 6.31201) (xy -6.137616 6.3123)
+				(xy -6.089511 6.37209) (xy -5.983111 6.487681) (xy -5.829948 6.647091) (xy -5.641555 6.838335) (xy -5.429465 7.049432)
+				(xy -5.405547 7.072992) (xy -5.138262 7.331828) (xy -4.931992 7.521883) (xy -4.782592 7.646663)
+				(xy -4.68592 7.709673) (xy -4.643339 7.717805) (xy -4.581196 7.682328) (xy -4.452237 7.600377) (xy -4.269778 7.480708)
+				(xy -4.047133 7.332074) (xy -3.797616 7.163228) (xy -3.739364 7.123505) (xy -2.912316 6.558724)
+				(xy -2.538821 6.72824) (xy -2.311684 6.827029) (xy -2.067872 6.926383) (xy -1.858275 7.005599) (xy -1.849042 7.008858)
+				(xy -1.685095 7.068871) (xy -1.558715 7.119618) (xy -1.497137 7.150159) (xy -1.497032 7.150247)
+				(xy -1.477493 7.205452) (xy -1.444279 7.341221) (xy -1.400687 7.542291) (xy -1.350016 7.793401)
+				(xy -1.295561 8.079287) (xy -1.291106 8.103388) (xy -1.236482 8.397941) (xy -1.186336 8.665316)
+				(xy -1.143898 8.88852) (xy -1.112402 9.050561) (xy -1.095077 9.134447) (xy -1.094775 9.135728) (xy -1.084232 9.171412)
+				(xy -1.063731 9.198354) (xy -1.020989 9.217782) (xy -0.943724 9.230925) (xy -0.819652 9.239011)
+				(xy -0.636491 9.243268) (xy -0.381958 9.244925) (xy -0.043769 9.24521) (xy 0 9.24521) (xy 0.348357 9.245003)
+			)
+			(stroke
+				(width 0.01)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.SilkS")
+			(uuid "3f8e835c-0680-476b-b38e-ee627c2a052a")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "mage_ss"
 		(layer "B.Cu")
 		(uuid "fc8832b1-2e54-4341-a51c-a46e012643f3")
-		(at 161.76 81.28 180)
+		(at 99.06 64.14 180)
 		(property "Reference" "G***"
 			(at 0 0 0)
 			(layer "B.SilkS")

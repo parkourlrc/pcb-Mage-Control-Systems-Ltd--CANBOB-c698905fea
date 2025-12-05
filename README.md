@@ -1,4 +1,6 @@
 # CANBOB
+[<img src="images/certification-mark-UK000085-wide.svg" alt="certification" width="300" height="200">](https://certification.oshwa.org/uk000085.html)
+
 The CAN Break Out Board (or CANBOB) is a module board that enables USB or SPI to CAN communication using the MCP2515. The jobset generated files (i.e. Gerbers and BOM) are in the Releases section of the repository.
 
 For programming the on-board ATmega please see the [Programming ATmega.md](<firmware/Programming ATmega.md>) file and for testing it with a Raspberry Pi see the [Raspi CAN Setup.md](<firmware/Raspi CAN Setup.md>). 
